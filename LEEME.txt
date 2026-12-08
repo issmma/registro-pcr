@@ -1,1 +1,4 @@
-Registro PCR V10.2. Prototipo de simulación, no oficial. Publicar todos los archivos en alojamiento HTTPS; abrir en Safari y añadir a pantalla de inicio. Comprobar avisos, modo avión y guardado antes de usar. No registrar identificadores.
+Registro PCR V11.0 — SOLO SIMULACIÓN.
+Subir estos seis archivos a la raíz del mismo repositorio GitHub Pages, sustituyendo los anteriores. No subir el ZIP ni datos clínicos.
+Desde V10.2 cerrar todas las ventanas de la app y volver a abrir con internet; puede requerir otro cierre/reapertura. Con V11, las futuras actualizaciones se ofrecen cuando hay un worker en espera y no se aplican desde el botón durante PCR/RCE. Una actualización activada por otro cliente no recarga esta pantalla. No actualizar durante simulación activa. Exportar antes de actualizar. El almacenamiento local conserva la clave V10.2; no se garantiza persistencia en iOS. Los iconos instalados pueden no cambiar hasta reinstalar.
+Sin validación clínica. Probar sonido, modo avión y recuperación.
