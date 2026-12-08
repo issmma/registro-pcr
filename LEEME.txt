@@ -1,0 +1,1 @@
+Registro PCR V10.2. Prototipo de simulación, no oficial. Publicar todos los archivos en alojamiento HTTPS; abrir en Safari y añadir a pantalla de inicio. Comprobar avisos, modo avión y guardado antes de usar. No registrar identificadores.
